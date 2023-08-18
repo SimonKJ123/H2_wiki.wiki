@@ -50,8 +50,4 @@ namespace Arial_Omkreds
         }
 
     }
-
-
-
-
 ```
