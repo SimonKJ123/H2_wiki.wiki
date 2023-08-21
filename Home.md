@@ -1,1 +1,1 @@
-# info omkring H2 Forløb
+# info omkring H1 Forløb
