@@ -176,3 +176,5 @@ namespace H1_Hangman_Project
     }
 }
 ```
+
+[Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
