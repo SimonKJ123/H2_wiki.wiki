@@ -368,3 +368,139 @@ public class Database
 
 ```
 
+## Movie.cs
+
+```csharp
+
+
+
+
+public class Movie
+{
+    public string Title { get; set; } = "";
+    public string Length { get; set; } = "";
+    public string Genre { get; set; } = "";
+    public string Relasedate { get; set; } = "";
+    public string Web { get; set; } = "";
+    public void Print()
+    {
+        var movie = this;
+        Console.WriteLine();
+        Console.WriteLine($"Title: {movie.Title}");
+        Console.WriteLine($"Length: {movie.Length}");
+        Console.WriteLine($"Gerne: {movie.Genre}");
+        Console.WriteLine($"Relasedate: {movie.Relasedate}");
+        Console.WriteLine($"Website: {movie.Web}");
+    }
+
+    public bool Contains(string query)
+    {
+        var movie = this;
+        return movie.Title.Contains(query) ||
+               movie.Genre.Contains(query) ||
+               movie.Relasedate.Contains(query) ||
+               movie.Web.Contains(query);
+    }
+}
+
+```
+
+## Music.cs
+
+```csharp
+
+
+public class Music
+{
+    public string Title { get; set; } = "";
+    public string Artist { get; set; } = "";
+    public string Genre { get; set; } = "";
+    public string Album { get; set; } = "";
+    public string Length { get; set; } = "";
+    public string Relasedate { get; set; } = "";
+    public string Web { get; set; } = "";
+
+    public void Print()
+    {
+        var music = this;
+        Console.WriteLine();
+        Console.WriteLine($"Title: {music.Title}");
+        Console.WriteLine($"Lenght: {music.Length}");
+        Console.WriteLine($"Gerne: {music.Genre}");
+        Console.WriteLine($"Relase Date: {music.Relasedate}");
+        Console.WriteLine($"Artist: {music.Artist}");
+        Console.WriteLine($"Album: {music.Album}");
+        Console.WriteLine($"Website: {music.Web}");
+        
+    }
+
+    public bool Contains(string query)
+    {
+        var music = this;
+        return music.Title.Contains(query) ||
+               music.Genre.Contains(query) ||
+               music.Relasedate.Contains(query) ||
+               music.Artist.Contains(query) ||
+               music.Album.Contains(query) ||
+               music.Web.Contains(query);
+    }
+
+}
+
+
+```
+## Series.cs
+
+
+```csharp
+
+
+
+public class Series
+{
+    public string Title { get; set; } = "";
+    public string TitleEpisode { get; set; } = "";
+    public string Genre { get; set; } = "";
+    public string Length { get; set; } = "";
+    public string Relasedate { get; set; } = "";
+    public string Season { get; set; } = "";
+    public string Episode { get; set; } = "";
+    public string Web { get; set; } = "";
+    public void Print()
+    {
+        var series = this;
+        Console.WriteLine();
+        Console.WriteLine($"Title: {series.Title}");
+        Console.WriteLine($"EpisodeTitle: {series.TitleEpisode}");
+        Console.WriteLine($"Episode: {series.Episode}");
+        Console.WriteLine($"Length: {series.Length}");
+        Console.WriteLine($"Gerne: {series.Genre}");
+        Console.WriteLine($"Season: {series.Season}");
+        Console.WriteLine($"Relase Date: {series.Relasedate}");
+        Console.WriteLine($"Website: {series.Web}");
+        
+    }
+    public bool Contains(string query)
+    {
+        var series = this;
+        return series.Title.Contains(query) ||
+               series.Genre.Contains(query) ||
+               series.Relasedate.Contains(query) ||
+               series.TitleEpisode.Contains(query) ||
+               series.Season.Contains(query) ||
+               series.Episode.Contains(query) ||
+               series.Web.Contains(query);
+    }
+
+}
+
+
+
+
+
+
+```
+
+
+
+
