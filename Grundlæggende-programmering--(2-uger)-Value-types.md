@@ -1,4 +1,5 @@
-﻿using System;
+```csharp﻿
+using System;
 using System.Collections.Generic;
 using static System.Random;
 using System.Text;
@@ -170,3 +171,4 @@ namespace H1_Hangman_Project
         }
     }
 }
+```
