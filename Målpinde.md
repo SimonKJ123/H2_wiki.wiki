@@ -95,7 +95,6 @@ for (statement 1; statement 2; statement 3)
 <details>
 ```csharp
 
-
 foreach (type variableName in arrayName) 
 {
   // code block to be executed
@@ -103,8 +102,8 @@ foreach (type variableName in arrayName)
 
 
 ```
-
 </details>
+
 
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
