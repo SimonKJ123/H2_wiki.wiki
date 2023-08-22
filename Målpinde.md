@@ -10,6 +10,7 @@
  
 
 ### 3. Eleven kan definere og designe egne klasser.
+<details>
 
 ```csharp
 class person()
@@ -17,7 +18,7 @@ class person()
 
 }
 ```
-
+</details>
  
 
 ### 4. Eleven kan erklære og instantiere objekter.
