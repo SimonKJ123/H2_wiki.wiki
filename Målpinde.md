@@ -9,40 +9,40 @@
 
  
 
-###3. Eleven kan definere og designe egne klasser.
+### 3. Eleven kan definere og designe egne klasser.
 
  
 
-###4. Eleven kan erklære og instantiere objekter.
+### 4. Eleven kan erklære og instantiere objekter.
 
  
 
-###5. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
+### 5. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
 
  
 
-###6. Eleven kan anvende en given kodestandard for det pågældende sprog.
+### 6. Eleven kan anvende en given kodestandard for det pågældende sprog.
 
  
 
-###7. Eleven kan håndtere "exception handling".
+### 7. Eleven kan håndtere "exception handling".
 
  
 
-###8. Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.
+### 8. Eleven kan redegøre for OOP konceptet såsom indkapsling, polymorfi og arv.
 
  
 
-###9. Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+### 9. Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
 
  
 
-###10. Eleven kan implementere abstrakte klasser og metoder.
+### 10. Eleven kan implementere abstrakte klasser og metoder.
 
  
 
-###11. Eleven kan skelne mellem override og overload af metoder.
+### 11. Eleven kan skelne mellem override og overload af metoder.
 
  
 
-###12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
+### 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
