@@ -76,13 +76,13 @@ static void Main(string[] args)
 
 
 ### For Loop
-<Loop>
+<Details>
 ```csharp
 for (statement 1; statement 2; statement 3) 
 {
   // code block to be executed
 }
 ```
-</Loop>
+</Details>
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
