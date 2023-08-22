@@ -76,7 +76,7 @@ static void Main(string[] args)
 
 
 ### For Loop
-<Details>
+<details>
 
 ```csharp
 
@@ -88,6 +88,6 @@ for (statement 1; statement 2; statement 3)
 }
 
 ```
-</Details>
+</details>
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
