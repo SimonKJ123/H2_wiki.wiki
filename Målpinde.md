@@ -34,7 +34,7 @@ class car()
 string color = "red"
 static void Main(string[] args)
 {
- 
+ //instantiering af object
  Car Wheels = new Car();
  Console.WriteLine(Wheels.color);
 
