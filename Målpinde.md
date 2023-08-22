@@ -11,6 +11,7 @@
 
 ### 3. Eleven kan definere og designe egne klasser.
 <details>
+<summery>Class<summery>
 
 ```csharp
 class person()
