@@ -93,6 +93,7 @@ for (statement 1; statement 2; statement 3)
 ### ForEach Loop
 
 <details>
+
 ```csharp
 
 foreach (type variableName in arrayName) 
