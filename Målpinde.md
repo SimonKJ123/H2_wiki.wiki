@@ -74,4 +74,15 @@ static void Main(string[] args)
 
 ### 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
 
+
+### For Loop
+<Loop>
+```csharp
+for (statement 1; statement 2; statement 3) 
+{
+  // code block to be executed
+}
+```
+</Loop>
+
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
