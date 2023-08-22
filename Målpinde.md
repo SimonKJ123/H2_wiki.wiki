@@ -16,7 +16,7 @@
 ```csharp
 class person()
 {
-
+//Full med indhold i forhold til forbug
 }
 ```
 </details>
