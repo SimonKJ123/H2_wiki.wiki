@@ -46,3 +46,5 @@
  
 
 ### 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
+
+[Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
