@@ -1,6 +1,6 @@
 # Målpinde
 
-### 1.[Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.](https://github.com/SimonKJ123/H2_wiki/wiki/Objektorienteret-programmering-(2-uger)-Refences-types)
+### 1. [Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.](https://github.com/SimonKJ123/H2_wiki/wiki/Objektorienteret-programmering-(2-uger)-Refences-types)
 
  
 
