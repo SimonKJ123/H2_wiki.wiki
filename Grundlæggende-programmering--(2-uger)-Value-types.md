@@ -1,6 +1,6 @@
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
 
-### Simpelt Hangman spil hvor den vælger et ord fra en liste og du så skal gætte bugstaverne i det ord for hver bugstav du vælger forket bliver en kropsdele indsat når der er en hel person taber du spilet men vis du gætte ordet før det vinder du.
+### Simpelt Hangman spil hvor den vælger et ord fra en liste. Du så skal gætte bugstaverne i det ord for hver bugstav du vælger forket bliver en kropsdele indsat. Når der er en hel person har du tabt, men vis du gætte ordet før det vinder du.
 
 # Hangman Game
 
