@@ -77,6 +77,7 @@ static void Main(string[] args)
 
 ### For Loop
 <details>
+<summery>For Loop</summery>
 
 ```csharp
 
@@ -93,6 +94,7 @@ for (statement 1; statement 2; statement 3)
 ### ForEach Loop
 
 <details>
+<summery>ForEach Loop</summery>
 
 ```csharp
 
@@ -103,6 +105,23 @@ foreach (type variableName in arrayName)
 
 
 ```
+</details>
+
+
+<details>
+<summery>While Loop</summery>
+
+```csharp
+
+while (condition) 
+{
+  // code block to be executed
+}
+
+
+```
+
+
 </details>
 
 
