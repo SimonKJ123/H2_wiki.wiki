@@ -4,7 +4,7 @@
 
  
 
-### 2. Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.
+### 2. [Eleven har en grundlæggende viden om det valgte programmeringssprog/framework.](https://github.com/SimonKJ123/H2_wiki/wiki/Grundl%C3%A6ggende-programmering--(2-uger)-Value-types)
 
  
 
