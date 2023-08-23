@@ -103,8 +103,9 @@ foreach (type variableName in arrayName)
   // code block to be executed
 }
 
-
 ```
+
+### While Loop
 </details>
 
 
