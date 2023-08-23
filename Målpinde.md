@@ -106,6 +106,7 @@ foreach (type variableName in arrayName)
 ```
 
 ### While Loop
+
 </details>
 
 
