@@ -105,11 +105,9 @@ foreach (type variableName in arrayName)
 
 ```
 
-### While Loop
-
 </details>
 
-
+### While Loop
 <details>
 <summery>While Loop</summery>
 
