@@ -109,6 +109,40 @@ namespace KnotConverter
     }
 
 }
+```
+
+## ClassB
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace KnotConverter
+{
+    class B
+    {
+        public B()
+        {
+            
+        }
+
+        public double KnotsToKmh(double knots)
+        {
+            double kmh = knots * 1.852;
+            return kmh;
+        }
+
+        public double KmhToKnots(double kmh)
+        {
+            double knots = kmh / 1.852;
+            return knots;
+        }
+    }
+
+}
 
 
 
