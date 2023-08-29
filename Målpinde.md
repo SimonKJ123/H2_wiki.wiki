@@ -119,6 +119,16 @@ for (statement 1; statement 2; statement 3)
 
 }
 
+
+//Counts Backwards
+string name = Console.ReadLine();
+
+for(int i = name.length -1; i <= 0 ; i--);
+{
+  Console.WriteLine(name[i]);
+}
+
+
 ```
 </details>
 
