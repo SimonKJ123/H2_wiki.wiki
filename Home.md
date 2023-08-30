@@ -8,3 +8,5 @@
 ### [Objektorienteret programmering](https://github.com/SimonKJ123/H2_wiki/wiki/Objektorienteret-programmering-(2-uger)-Refences-types)
 
 ### [SKP](https://github.com/SimonKJ123/H2_wiki/wiki/SKP)
+
+### [Notes](https://github.com/SimonKJ123/H2_wiki/wiki/Notes)
