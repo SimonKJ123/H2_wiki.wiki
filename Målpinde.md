@@ -72,37 +72,5 @@ static void Main(string[] args)
  
 
 ### 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
-<details>
-
-```csharp
-
-//The code is accessible for all classes.
-public class Car()
-{
-
-}
-
-//The code is only accessible within its own assembly, but not from another assembly.
-internal class Car()
-{
-
-}
-
-//The code is only accessible within the same class.
-private class Car()
-{
-
-}
-
-//The code is accessible within the same class, or in a class that is inherited from that class.
-protected class Car()
-{
-
-}
-
-
-
-```
-</details>
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
