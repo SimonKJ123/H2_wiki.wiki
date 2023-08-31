@@ -12,25 +12,6 @@
  
 
 ### 4. Eleven kan erklære og instantiere objekter.
-
-<details>
-<summery>Object<summery>
-
-```csharp
-class car()
-{
-
-string color = "red"
-static void Main(string[] args)
-{
- //instantiering af object
- Car Wheels = new Car();
- Console.WriteLine(Wheels.color);
-
-}
-```
-</details>
-
  
 
 ### 5. Eleven kan redegøre for typer af collections og kan udpege hensigtmæssigt i forhold til et behov.
