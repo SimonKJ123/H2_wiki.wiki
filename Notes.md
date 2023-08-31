@@ -93,5 +93,18 @@ protected class Car()
 </details>
 
 
+### Class Design
+<details>
+<summery>Class<summery>
+
+```csharp
+class person()
+{
+//Full med indhold i forhold til forbug
+}
+```
+</details>
+
+
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
