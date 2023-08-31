@@ -106,5 +106,25 @@ class person()
 </details>
 
 
+### instantiation af Object
+<details>
+<summery>Object<summery>
+
+```csharp
+class car()
+{
+
+string color = "red"
+static void Main(string[] args)
+{
+ //instantiering af object
+ Car Wheels = new Car();
+ Console.WriteLine(Wheels.color);
+
+}
+```
+</details>
+
+
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
