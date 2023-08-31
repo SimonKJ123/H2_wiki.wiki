@@ -106,7 +106,7 @@ class person()
 </details>
 
 
-### instantiation af Object
+### Instantiation af Object
 <details>
 <summery>Object<summery>
 
