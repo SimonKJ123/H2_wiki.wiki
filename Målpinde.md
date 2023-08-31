@@ -9,16 +9,6 @@
  
 
 ### 3. Eleven kan definere og designe egne klasser.
-<details>
-<summery>Class<summery>
-
-```csharp
-class person()
-{
-//Full med indhold i forhold til forbug
-}
-```
-</details>
  
 
 ### 4. Eleven kan erklære og instantiere objekter.
