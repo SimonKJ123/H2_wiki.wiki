@@ -159,6 +159,33 @@ namespace Inject
 ```
 </details>
 
+<details>
+
+```HTML
+@page "/counter"
+@inject MitNavn myService
+
+<PageTitle>Inject</PageTitle>
+
+<h1>Inject</h1>
+
+<h2>@myService.Name</h2>
+
+```
+
+```csharp
+namespace Inject
+{
+    public class MitNavn
+    {
+        public string Navn = "Simon";
+        public string Name { get; set; } = "Simon2";
+    }
+}
+```
+
+</details>
+
 
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
