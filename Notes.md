@@ -125,6 +125,25 @@ static void Main(string[] args)
 ```
 </details>
 
+```HTML
+@page "/"
+
+<PageTitle>Index</PageTitle>
+
+<h1>Hello, world!</h1>
+<h1>@mitNavn.Navn</h1>
+Welcome to your new app.
+
+@code{
+    MitNavn mitNavn = new MitNavn();
+}
+
+<SurveyPrompt Title="How is Blazor working for you?" />
+
+
+
+```
+
 
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
