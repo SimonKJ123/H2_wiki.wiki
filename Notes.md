@@ -180,7 +180,6 @@ namespace Inject
 {
     public class MitNavn
     {
-        public string Navn = "Simon";
         public string Name { get; set; } = "Simon2";
     }
 }
