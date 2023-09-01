@@ -125,6 +125,11 @@ static void Main(string[] args)
 ```
 </details>
 
+Call Class in HTML
+
+<details>
+<summery>Index<summery>
+
 ```HTML
 @page "/"
 
@@ -143,7 +148,7 @@ Welcome to your new app.
 
 
 ```
-
+</details>
 
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
