@@ -125,7 +125,7 @@ static void Main(string[] args)
 ```
 </details>
 
-Call Class in HTML
+### Call Class in HTML
 
 <details>
 <summery>Index<summery>
@@ -145,10 +145,20 @@ Welcome to your new app.
 
 <SurveyPrompt Title="How is Blazor working for you?" />
 
+```
 
+```csharp
 
+namespace Inject
+{
+    public class MitNavn
+    {
+        public string Navn = "Simon";
+    }
+}
 ```
 </details>
+
 
 
 [Tilbage](https://github.com/SimonKJ123/H2_wiki/wiki)
